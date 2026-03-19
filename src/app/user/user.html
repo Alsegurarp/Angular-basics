@@ -1,0 +1,9 @@
+<div class="min-w-20 min-h-8 rounded-md px-5 py-2">
+    <button class="flex flex-row bg-blue-300 hover:bg-blue-500 min-w-20 min-h-8 rounded-md px-5 py-2 gap-2 items-center "
+    (click)="onHandleClick()" >
+        <img 
+            [src]="'assets/' + user.avatar" 
+            class="w-5 h-5 rounded-full" />
+        <p class="">{{ user.name }}</p>
+    </button>
+</div>
